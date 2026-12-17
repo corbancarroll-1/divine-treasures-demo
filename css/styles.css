@@ -180,3 +180,9 @@ h1 em, h2 em { font-style: italic; color: var(--rose); }
   .ideas li > span:last-child { grid-column: 2; }
 }
 @media (max-width: 560px) { .status { display: none; } .form { grid-template-columns: 1fr; padding: 1.4rem; } .grid { gap: 1.6rem 1rem; } }
+
+/* real photos */
+.arch img { aspect-ratio: 519 / 666; object-fit: cover; }
+.inside { padding-bottom: clamp(3rem, 6vw, 5rem); }
+.inside img { width: 100%; height: clamp(220px, 36vw, 440px); object-fit: cover; border-radius: 18px; }
+.inside figcaption { margin-top: .8rem; text-align: center; color: var(--muted); font-family: var(--display); font-style: italic; font-size: 1.3rem; }
